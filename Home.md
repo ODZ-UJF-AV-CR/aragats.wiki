@@ -23,8 +23,8 @@ Noise ch. | 0..65535 | Dec | Number of events
 Noise ch. | 0..65535 | Dec | Number of events
 Noise ch. | 0..65535 | Dec | Number of events
 Noise ch. | 0..65535 | Dec | Number of events
-1st ch. | 0..65535 | Dec | Number of events in the 1st ch. <br /> (1st ch. if <position of the 1st channe> == 255)
-2nd ch. | 0..65535 |  Dec | Number of events in the 2nd ch. <br /> (1st ch. if <position of the 1st channe> == 254) <br /> (2nd ch. if <position of the 1st channe> == 255)
+1st ch. | 0..65535 | Dec | Number of events in the 1st ch. <br /> (1st ch. if <position of the 1st channel> == 255)
+2nd ch. | 0..65535 |  Dec | Number of events in the 2nd ch. <br /> (1st ch. if <position of the 1st channel> == 254) <br /> (2nd ch. if <position of the 1st channel> == 255)
 ... | ... |
 256th ch. | 0..65535 |  Dec | Number of events in 256th ch.
 filter suppressions | 0..65535 | Dec | Number of ussage of digital filter for double peak suppression
