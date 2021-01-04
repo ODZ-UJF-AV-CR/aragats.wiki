@@ -16,8 +16,14 @@ Value | Range | type |Note
 $CANDY | 6 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
 measurement No. | 0..65535 | Dec | Sequential number
 uptime | 0..4294967295 | Dec | Time in seconds from power-on
-1-st ch. | 0..65535 | Dec | Number of events in 1-st ch.
-2-nd ch. | 0..65535 |  Dec |Number of events in 2-nd ch.
+Noise ch. | 0..65535 | Dec | Number of events
+Noise ch. | 0..65535 | Dec | Number of events
+Noise ch. | 0..65535 | Dec | Number of events
+Noise ch. | 0..65535 | Dec | Number of events
+Noise ch. | 0..65535 | Dec | Number of events
+Noise ch. | 0..65535 | Dec | Number of events
+1-st ch. | 0..65535 | Dec | Number of events in 1-st ch. if <position of the 1-st channe> = 255
+2-nd ch. | 0..65535 |  Dec |Number of events in 2-nd ch. (1-st ch. if <position of the 1-st channe> = 254)
 ... | ... |
 256-th ch. | 0..65535 |  Dec |Number of events in 256-th ch.
 filter suppressions | 0..65535 | Dec | Number of ussage of digital filter for double peak suppression
