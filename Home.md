@@ -7,7 +7,7 @@ Example of output:
 ```
 ### $CANDY - dosimeter data
 
-`<Unix Tomestamp>, $CANDY3, <measurement No.> , <uptime>,  <1-st ch.>, <2-nd ch.>, <3-rd ch.>,..., <filter suppressions>, <flux>, <position of the 1-st channel>` 
+`<Unix Tomestamp>, $CANDY3, <measurement No.> , <uptime>,  <1st ch.>, <2nd ch.>, <3rd ch.>,..., <filter suppressions>, <flux>, <position of the 1st channel>` 
 
 There is a message with measured data.  
 
@@ -23,12 +23,12 @@ Noise ch. | 0..65535 | Dec | Number of events
 Noise ch. | 0..65535 | Dec | Number of events
 Noise ch. | 0..65535 | Dec | Number of events
 Noise ch. | 0..65535 | Dec | Number of events
-1-st ch. | 0..65535 | Dec | Number of events in 1-st ch. <br /> (1-st ch. if <position of the 1-st channe> == 255)
-2-nd ch. | 0..65535 |  Dec |Number of events in 2-nd ch. <br /> (1-st ch. if <position of the 1-st channe> == 254) <br /> (2-nd ch. if <position of the 1-st channe> == 255)
+1st ch. | 0..65535 | Dec | Number of events in the 1st ch. <br /> (1st ch. if <position of the 1st channe> == 255)
+2nd ch. | 0..65535 |  Dec | Number of events in the 2nd ch. <br /> (1st ch. if <position of the 1st channe> == 254) <br /> (2nd ch. if <position of the 1st channe> == 255)
 ... | ... |
-256-th ch. | 0..65535 |  Dec |Number of events in 256-th ch.
+256th ch. | 0..65535 |  Dec | Number of events in 256th ch.
 filter suppressions | 0..65535 | Dec | Number of ussage of digital filter for double peak suppression
 flux | 0..65535 | Dec | Flux calculated for channels above noise
-position of the 1-st channel | 0..511 | Dec | Offset of ADC
+position of the 1st channel | 0..511 | Dec | Offset of ADC
 
-Deposited energy in 1-st channel is 200 keV +- 40 keV. Channel width is 38 keV +- 3 keV.
+Deposited energy in the 1st channel is 200 keV +- 40 keV. Channel width is 38 keV +- 3 keV.
