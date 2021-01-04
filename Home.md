@@ -14,7 +14,7 @@ There is a message with measured data.
 Value | Range | type |Note
 --- | --- | --- | ---
 Unix Timestamp | 13 B | [Unix Time](https://en.wikipedia.org/wiki/Unix_time) | UTC
-$CANDY | 6 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
+$CANDY3 | 7 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
 measurement No. | 0..65535 | Dec | Sequential number
 uptime | 0..4294967295 | Dec | Time in seconds from power-on
 Noise ch. | 0..65535 | Dec | Number of events
