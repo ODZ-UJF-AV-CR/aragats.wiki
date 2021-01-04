@@ -30,3 +30,4 @@ filter suppressions | 0..65535 | Dec | Number of ussage of digital filter for do
 flux | 0..65535 | Dec | Flux calculated for channels above noise
 position of the 1-st channel | 0..511 | Dec | Offset of ADC
 
+Deposited energy in 1-st channel is 200 keV +- 40 keV. Channel width is 38 keV +- 3 keV.
